@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | Henry's Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header scrolled">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Henry's Kitchen">
+        <span class="logo-text">Henry's <span>Kitchen</span></span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html" class="active">Menu</a>
+        <a href="banquet.html">Banquet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="catering.html">Catering</a>
+        <a href="contact.html">Contact</a>
+        <a href="hours.html">Hours</a>
+        <a href="booking.html">Booking</a>
+        <a href="menu-kit.html">Menu Kit</a>
+      </nav>
+      <a href="booking.html" class="btn btn-primary header-cta">Book a Table</a>
+      <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="nav-mobile">
+    <button class="close-nav" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="menu.html">Menu</a>
+    <a href="banquet.html">Banquet Facility</a><a href="gallery.html">Gallery</a><a href="catering.html">Catering</a>
+    <a href="contact.html">Contact Us</a><a href="hours.html">Visiting Hours</a><a href="booking.html">Online Booking</a><a href="menu-kit.html">Menu Kit</a>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Home</a> / Menu</nav>
+      <h1>Our Menu</h1>
+      <p>Handcrafted dishes grilled to perfection, inspired by global flavours and local heart.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-category="">All</button>
+        <button class="menu-tab" data-category="starters">Starters</button>
+        <button class="menu-tab" data-category="mains">Mains</button>
+        <button class="menu-tab" data-category="grills">From the Grill</button>
+        <button class="menu-tab" data-category="desserts">Desserts</button>
+        <button class="menu-tab" data-category="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-category reveal" data-category="starters">
+        <h3>Starters & Light Bites</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Crispy Fried Mushroom</h4><p>Golden, crunchy mushrooms with a juicy, flavourful centre</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹280</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Charred Edamame</h4><p>Smoky edamame with sea salt and lime zest</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹220</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Prawn Tempura</h4><p>Light, crispy batter with sweet chilli dipping sauce</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹420</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Chicken Satay Skewers</h4><p>Marinated chicken with peanut sauce and pickled cucumber</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹350</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category reveal" data-category="mains">
+        <h3>Main Courses</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Braised Pork with Hoisin Sauce</h4><p>Tender pork simmered in a sweet, savoury hoisin glaze</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹580</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Grilled Basa with Herb Butter Rice</h4><p>Soft, smoky basa with fragrant herb-infused butter rice</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹520</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Seafood Platter</h4><p>Sea stars, octopus, shrimp, prawns & basa in perfect harmony</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹980</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Thai Green Curry Bowl</h4><p>Aromatic coconut curry with jasmine rice and fresh herbs</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹450</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category reveal" data-category="grills">
+        <h3>From the Grill</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Henry's Signature Ribeye</h4><p>300g prime ribeye, char-grilled with rosemary butter</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹890</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Lamb Chops</h4><p>Herb-marinated lamb chops with mint chimichurri</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹750</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>BBQ Chicken Half</h4><p>Smoky glazed half chicken with coleslaw and fries</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹480</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Grilled Vegetable Platter</h4><p>Seasonal vegetables with balsamic reduction</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹380</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category reveal" data-category="desserts">
+        <h3>Desserts</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Dark Chocolate Lava Cake</h4><p>Warm molten centre with vanilla bean ice cream</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹320</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Mango Sticky Rice</h4><p>Thai classic with coconut cream and fresh mango</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹280</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Tiramisu</h4><p>Classic Italian with espresso-soaked ladyfingers</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹300</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category reveal" data-category="drinks">
+        <h3>Drinks & Beverages</h3>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Fresh Lime Soda</h4><p>House-made with mint and ginger</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹120</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Mango Lassi</h4><p>Creamy, refreshing traditional blend</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹150</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Iced Thai Tea</h4><p>Sweet, creamy Thai-style iced tea</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹180</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info"><h4>Fresh Fruit Smoothie</h4><p>Seasonal fruits blended to order</p></div>
+            <span class="menu-item-dots"></span><span class="menu-item-price">â‚¹200</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-2 reveal">
+        <a href="menu-kit.html" class="btn btn-outline">Download Menu Kit</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><img src="logo.png" alt="Henry's Kitchen"><span class="logo-text">Henry's <span>Kitchen</span></span></a>
+          <p>Manipur's premier rooftop barbeque destination.</p>
+          <div class="footer-social"><a href="#">Fb</a><a href="#">Ig</a><a href="#">Wa</a></div>
+        </div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="booking.html">Online Booking</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="banquet.html">Banquet Facility</a></li><li><a href="catering.html">Catering</a></li><li><a href="menu-kit.html">Menu Kit</a></li><li><a href="hours.html">Visiting Hours</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+917005613534">+91 7005613534</a></li><li><a href="mailto:hello@henryskitchen.com">hello@henryskitchen.com</a></li><li><a href="contact.html">Get Directions</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Henry's Kitchen. All rights reserved.</p><div class="footer-bottom-links"><a href="contact.html">Contact</a><a href="hours.html">Hours</a><a href="menu-kit.html">Menu Kit</a></div></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

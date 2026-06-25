@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catering | Henry's Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header scrolled">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Henry's Kitchen">
+        <span class="logo-text">Henry's <span>Kitchen</span></span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="catering.html" class="active">Catering</a>
+        <a href="contact.html">Contact</a>
+        <a href="hours.html">Hours</a>
+        <a href="booking.html">Booking</a>
+        <a href="menu-kit.html">Menu Kit</a>
+      </nav>
+      <a href="booking.html" class="btn btn-primary header-cta">Book a Table</a>
+      <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="nav-mobile">
+    <button class="close-nav" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="menu.html">Menu</a>
+    <a href="banquet.html">Banquet Facility</a><a href="gallery.html">Gallery</a><a href="catering.html">Catering</a>
+    <a href="contact.html">Contact Us</a><a href="hours.html">Visiting Hours</a><a href="booking.html">Online Booking</a><a href="menu-kit.html">Menu Kit</a>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Home</a> / Catering</nav>
+      <h1>Catering Services</h1>
+      <p>Bring the Henry's Kitchen experience to your venue — corporate events, parties, and private gatherings.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="split-layout reveal">
+        <div>
+          <p class="section-eyebrow">Off-Site Catering</p>
+          <h2>Flavour, Delivered</h2>
+          <p style="color: var(--text-muted); font-weight: 300; margin-bottom: 1.25rem;">Whether it's a corporate lunch, wedding reception, or intimate house party, our catering team brings the same quality and passion from our kitchen to your location.</p>
+          <p style="color: var(--text-muted); font-weight: 300;">From live grill stations to fully plated multi-course meals, we customize every menu to suit your event, dietary requirements, and budget.</p>
+        </div>
+        <img src="featured-seafood.jpg" alt="Catering spread">
+      </div>
+    </div>
+  </section>
+
+  <section class="about-strip">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-eyebrow">Catering Options</p>
+        <h2>Choose Your Style</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="info-grid">
+        <div class="info-card reveal">
+          <div class="info-card-icon">&#9832;</div>
+          <h3>Live Grill Station</h3>
+          <p>Our signature rooftop barbeque experience brought to your venue with on-site chefs and fresh grilled selections.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-card-icon">&#9733;</div>
+          <h3>Buffet Service</h3>
+          <p>Curated buffet spreads with starters, mains, and desserts — perfect for larger gatherings and corporate events.</p>
+        </div>
+        <div class="info-card reveal">
+          <div class="info-card-icon">&#9829;</div>
+          <h3>Plated Dinners</h3>
+          <p>Elegant multi-course plated service for formal occasions, anniversaries, and upscale private dinners.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="split-layout reveal">
+        <div class="form-card">
+          <h3 style="margin-bottom: 0.5rem;">Request a Catering Quote</h3>
+          <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1.5rem; font-weight: 300;">Fill in the details below and our catering team will respond within 48 hours.</p>
+          <form data-mock>
+            <div class="form-grid">
+              <div class="form-group"><label>Name</label><input type="text" placeholder="Your name" required></div>
+              <div class="form-group"><label>Email</label><input type="email" placeholder="you@email.com" required></div>
+              <div class="form-group"><label>Event Date</label><input type="date" required></div>
+              <div class="form-group"><label>Guest Count</label><input type="number" placeholder="50" min="10" required></div>
+              <div class="form-group full"><label>Catering Style</label>
+                <select required>
+                  <option value="">Select style</option>
+                  <option>Live Grill Station</option>
+                  <option>Buffet Service</option>
+                  <option>Plated Dinner</option>
+                  <option>Custom / Mixed</option>
+                </select>
+              </div>
+              <div class="form-group full"><label>Additional Notes</label><textarea placeholder="Venue location, dietary requirements, etc."></textarea></div>
+              <div class="form-group full"><button type="submit" class="btn btn-primary" style="width:100%">Request Quote</button></div>
+            </div>
+          </form>
+        </div>
+        <div class="services-list">
+          <div class="service-item reveal">
+            <span class="service-num">01</span>
+            <div><h4>Minimum Order</h4><p>30 guests for off-site catering Â· 15 guests for pickup platters</p></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">02</span>
+            <div><h4>Service Area</h4><p>Imphal and surrounding areas within 30 km radius</p></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">03</span>
+            <div><h4>Lead Time</h4><p>Minimum 7 days advance booking Â· 14 days for events over 100 guests</p></div>
+          </div>
+          <div class="service-item reveal">
+            <span class="service-num">04</span>
+            <div><h4>Pickup Platters</h4><p>Pre-ordered party platters available for smaller gatherings — call to order</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><img src="logo.png" alt="Henry's Kitchen"><span class="logo-text">Henry's <span>Kitchen</span></span></a><p>Manipur's premier rooftop barbeque destination.</p><div class="footer-social"><a href="#">Fb</a><a href="#">Ig</a><a href="#">Wa</a></div></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="booking.html">Online Booking</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="banquet.html">Banquet Facility</a></li><li><a href="catering.html">Catering</a></li><li><a href="menu-kit.html">Menu Kit</a></li><li><a href="hours.html">Visiting Hours</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+917005613534">+91 7005613534</a></li><li><a href="mailto:hello@henryskitchen.com">hello@henryskitchen.com</a></li><li><a href="contact.html">Get Directions</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Henry's Kitchen. All rights reserved.</p><div class="footer-bottom-links"><a href="contact.html">Contact</a><a href="hours.html">Hours</a><a href="menu-kit.html">Menu Kit</a></div></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

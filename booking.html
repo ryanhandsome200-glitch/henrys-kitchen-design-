@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Booking | Henry's Kitchen</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header scrolled">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="logo.png" alt="Henry's Kitchen">
+        <span class="logo-text">Henry's <span>Kitchen</span></span>
+      </a>
+      <nav class="nav-desktop">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="banquet.html">Banquet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="catering.html">Catering</a>
+        <a href="contact.html">Contact</a>
+        <a href="hours.html">Hours</a>
+        <a href="booking.html" class="active">Booking</a>
+        <a href="menu-kit.html">Menu Kit</a>
+      </nav>
+      <a href="booking.html" class="btn btn-primary header-cta">Book a Table</a>
+      <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="nav-mobile">
+    <button class="close-nav" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a><a href="about.html">About Us</a><a href="menu.html">Menu</a>
+    <a href="banquet.html">Banquet Facility</a><a href="gallery.html">Gallery</a><a href="catering.html">Catering</a>
+    <a href="contact.html">Contact Us</a><a href="hours.html">Visiting Hours</a><a href="booking.html">Online Booking</a><a href="menu-kit.html">Menu Kit</a>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Home</a> / Online Booking</nav>
+      <h1>Online Booking</h1>
+      <p>Reserve your table in just a few steps. We look forward to welcoming you.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="split-layout reveal">
+        <div class="form-card">
+          <h3 style="margin-bottom: 0.5rem;">Book a Table</h3>
+          <p style="color: var(--text-muted); font-size: 0.875rem; margin-bottom: 1.5rem; font-weight: 300;">Select your preferred date, time, and party size. Confirmation will be sent via SMS or email.</p>
+          <form data-mock>
+            <div class="form-grid">
+              <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name" required></div>
+              <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91" required></div>
+              <div class="form-group"><label>Email</label><input type="email" placeholder="you@email.com"></div>
+              <div class="form-group"><label>Party Size</label>
+                <select required>
+                  <option value="">Guests</option>
+                  <option>1—2</option><option>3—4</option><option>5—6</option><option>7—10</option><option>10+</option>
+                </select>
+              </div>
+              <div class="form-group"><label>Date</label><input type="date" required></div>
+              <div class="form-group"><label>Time</label>
+                <select required>
+                  <option value="">Select time</option>
+                  <option>1:00 PM</option><option>1:30 PM</option><option>2:00 PM</option>
+                  <option>3:00 PM</option><option>3:30 PM</option><option>4:00 PM</option>
+                  <option>5:00 PM</option><option>5:30 PM</option><option>6:00 PM</option>
+                  <option>6:30 PM</option><option>7:00 PM</option><option>7:30 PM</option>
+                  <option>8:00 PM</option><option>8:30 PM</option>
+                </select>
+              </div>
+              <div class="form-group full"><label>Seating Preference</label>
+                <select>
+                  <option value="">No preference</option>
+                  <option>Rooftop Terrace</option>
+                  <option>Indoor Dining</option>
+                  <option>Window Table</option>
+                </select>
+              </div>
+              <div class="form-group full"><label>Special Requests</label><textarea placeholder="Allergies, celebrations, accessibility needs..."></textarea></div>
+              <div class="form-group full"><button type="submit" class="btn btn-primary" style="width:100%">Confirm Booking</button></div>
+            </div>
+          </form>
+        </div>
+        <div>
+          <div class="info-card reveal" style="text-align: left; margin-bottom: 1.5rem;">
+            <h3>Booking Policy</h3>
+            <p>Tables are held for 15 minutes past reservation time. Cancellations should be made at least 2 hours in advance. For parties of 10+, please call us directly.</p>
+          </div>
+          <div class="info-card reveal" style="text-align: left; margin-bottom: 1.5rem;">
+            <h3>Prefer WhatsApp?</h3>
+            <p>Order or book instantly via WhatsApp for a faster response.</p>
+            <a href="#" class="btn btn-outline mt-2" style="margin-top: 1rem;">Order on WhatsApp</a>
+          </div>
+          <div class="info-card reveal" style="text-align: left;">
+            <h3>Visiting Hours</h3>
+            <p>Mon—Sat: 1 PM — 9 PM<br>Sunday: 12:30 PM — 9 PM</p>
+            <a href="hours.html" class="gold" style="font-size: 0.875rem;">View full hours â†’</a>
+          </div>
+          <img src="hero-bg.jpg" alt="Rooftop dining" style="margin-top: 1.5rem; border-radius: var(--radius-lg); width: 100%; aspect-ratio: 4/3; object-fit: cover;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="index.html" class="logo"><img src="logo.png" alt="Henry's Kitchen"><span class="logo-text">Henry's <span>Kitchen</span></span></a><p>Manipur's premier rooftop barbeque destination.</p><div class="footer-social"><a href="#">Fb</a><a href="#">Ig</a><a href="#">Wa</a></div></div>
+        <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="booking.html">Online Booking</a></li></ul></div>
+        <div class="footer-col"><h4>Services</h4><ul><li><a href="banquet.html">Banquet Facility</a></li><li><a href="catering.html">Catering</a></li><li><a href="menu-kit.html">Menu Kit</a></li><li><a href="hours.html">Visiting Hours</a></li></ul></div>
+        <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:+917005613534">+91 7005613534</a></li><li><a href="mailto:hello@henryskitchen.com">hello@henryskitchen.com</a></li><li><a href="contact.html">Get Directions</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Henry's Kitchen. All rights reserved.</p><div class="footer-bottom-links"><a href="contact.html">Contact</a><a href="hours.html">Hours</a><a href="menu-kit.html">Menu Kit</a></div></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
